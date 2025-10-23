@@ -10,6 +10,8 @@ elif marks >= 60:
     grade = 'C'
 elif marks >= 40:
     grade = 'D'
+elif marks >= 40:
+    grade = 'E'
 else:
     grade = 'Fail'
 
